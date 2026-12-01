@@ -535,6 +535,13 @@
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
+
+    <url>
+        <loc>https://blog.structuretradelab.com/category/trading-psychology/build-confidence-after-big-loss/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
     
     <!-- strategy-analysis Posts -->                                                                         <!-- strategy-analysis Posts --> 
     
